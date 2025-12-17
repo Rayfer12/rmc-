@@ -1,0 +1,69 @@
+﻿  Entity.cpp
+  Screen.cpp
+C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(508,85): warning C4244: 'argument': conversion from '_Ty' to 'float', possible loss of data
+C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(508,85): warning C4244:         with
+C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(508,85): warning C4244:         [
+C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(508,85): warning C4244:             _Ty=int
+C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(508,85): warning C4244:         ]
+  (compiling source file 'Entity.cpp')
+      C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(508,85):
+      the template instantiation context (the oldest one first) is
+          C:\Users\Rayan\source\repos\Project1\Project1\Entity.cpp(58,13):
+          see reference to function template instantiation 'Projectile &std::vector<Projectile,std::allocator<Projectile>>::emplace_back<Vector2&,Vector2&,int,int>(Vector2 &,Vector2 &,int &&,int &&)' being compiled
+              C:\Users\Rayan\source\repos\Project1\Project1\Entity.cpp(58,25):
+              see the first reference to 'std::vector<Projectile,std::allocator<Projectile>>::emplace_back' in 'Player::Shoot'
+          C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\vector(924,24):
+          see reference to function template instantiation '_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_one_at_back<Vector2&,Vector2&,int,int>(Vector2 &,Vector2 &,int &&,int &&)' being compiled
+          with
+          [
+              _Ty=Projectile
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\vector(845,20):
+          see reference to function template instantiation '_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_back_with_unused_capacity<Vector2&,Vector2&,int,int>(Vector2 &,Vector2 &,int &&,int &&)' being compiled
+          with
+          [
+              _Ty=Projectile
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\vector(863,27):
+          see reference to function template instantiation 'void std::_Default_allocator_traits<_Alloc>::construct<_Ty,Vector2&,Vector2&,int,int>(_Alloc &,_Objty *const ,Vector2 &,Vector2 &,int &&,int &&)' being compiled
+          with
+          [
+              _Alloc=std::allocator<Projectile>,
+              _Ty=Projectile,
+              _Objty=Projectile
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xmemory(734,14):
+          see reference to function template instantiation '_Ty *std::construct_at<_Objty,Vector2&,Vector2&,int,int>(_Ty *const ,Vector2 &,Vector2 &,int &&,int &&) noexcept(<expr>)' being compiled
+          with
+          [
+              _Ty=Projectile,
+              _Objty=Projectile
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(509,90): warning C4244: 'argument': conversion from '_Ty' to 'float', possible loss of data
+C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(509,90): warning C4244:         with
+C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(509,90): warning C4244:         [
+C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(509,90): warning C4244:             _Ty=int
+C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(509,90): warning C4244:         ]
+  (compiling source file 'Entity.cpp')
+      C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xutility(509,90):
+      the template instantiation context (the oldest one first) is
+          C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\vector(863,27):
+          see reference to function template instantiation 'void std::_Default_allocator_traits<_Alloc>::construct<_Ty,Vector2&,Vector2&,int,int>(_Alloc &,_Objty *const ,Vector2 &,Vector2 &,int &&,int &&)' being compiled
+          with
+          [
+              _Alloc=std::allocator<Projectile>,
+              _Ty=Projectile,
+              _Objty=Projectile
+          ]
+          C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include\xmemory(734,14):
+          see reference to function template instantiation '_Ty *std::construct_at<_Objty,Vector2&,Vector2&,int,int>(_Ty *const ,Vector2 &,Vector2 &,int &&,int &&) noexcept(false)' being compiled
+          with
+          [
+              _Ty=Projectile,
+              _Objty=Projectile
+          ]
+  
+  main.cpp
+  Generating Code...
+  Project1.vcxproj -> C:\Users\Rayan\source\repos\Project1\x64\Debug\Project1.exe
